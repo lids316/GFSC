@@ -1,0 +1,6 @@
+1. in config.py
+you should change "model_path", "vocab_size", "encoder_lr", "classifier_lr"
+2. in data_loader.py
+you should change "padding_value" in line 22
+3. in model.py
+you should change "padding_value" in line 122, "input_ids" in line 131, 132, 133
