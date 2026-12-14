@@ -1,0 +1,98 @@
+P931	place served by transport hub	The transport hub (Arg1) functionally services or connects a specific city, administrative region, or geographical entity (Arg2).
+P4552	mountain range	The peak or geographical item (Arg1) physically and geologically belongs to a larger mountain system, chain, or subrange (Arg2).
+P140	religion	The person, group, or building (Arg1) maintains an association with or belongs to a specific religion, denomination, or religious organization (Arg2).
+P1923	participating team	The sports event, match, or tournament (Arg1) features the sports team, club, or group (Arg2) as an officially registered competitor.
+P150	contains administrative territorial entity	The administrative territorial entity (Arg1) contains and officially governs the direct subordinate administrative divisions or sub-jurisdictions (Arg2).
+P6	head of government	The state, city, or political body (Arg1) identifies (Arg2) as its primary individual holding the highest executive power.
+P27	country of citizenship	The person (Arg1) holds legal citizenship in the sovereign state (Arg2), which recognizes their national identity and rights.
+P449	original network	The program (Arg1) utilized the specific television network, radio station, or streaming service (Arg2) as its primary original distributor.
+P1435	heritage designation	The cultural or natural site (Arg1) possesses a specific official heritage status, legal protection level, or recognition (Arg2).
+P175	performer	The musical work, role, or recording (Arg1) features the actor, musician, band, or ensemble (Arg2) as its artistic performer.
+P1344	participant of	The person or organization (Arg1) participated as an active attendee or member in the specific event, competition, or historical process (Arg2).
+P39	position held	The person (Arg1) officially holds a specific institutional office, appointment, or role with a clear title and tenure (Arg2) (focuses on an appointed post, e.g., "CEO of X", "45th President").
+P527	has part	The subject (Arg1) is composed of or contains the specific smaller elements or members (Arg2) (the inverse of 'part of').
+P740	location of formation	The group, organization, or institution (Arg1) originated or formed in a specific city, town, or geographical location (Arg2).
+P706	located on terrain feature	The subject (Arg1) is physically situated on or occupies the surface of a specific natural landform or geophysical feature (Arg2), such as a mountain, island, valley, or peninsula (strictly focuses on physical geography and natural terrain).
+P84	architect	The building (Arg1) identifies (Arg2) as the individual architect or architectural firm responsible for its design and planning.
+P495	country of origin	The non-human item or creative work (Arg1) (such as a movie, food, or product) was first created, manufactured, or originated in the specific country (Arg2).
+P123	publisher	The creative work or media (Arg1) identifies (Arg2) as the entity responsible for its commercial branding, marketing, financial backing, and public distribution (focuses on the business of bringing the product to market).
+P57	director	The film, play, or video game (Arg1) identifies (Arg2) as the person responsible for its creative vision and artistic direction.
+P22	father	The child (Arg1) identifies (Arg2) as their biological or legally recognized father.
+P178	developer	The software, hardware, or technical system (Arg1) identifies (Arg2) as the entity responsible for its original programming, engineering design, and technical implementation (focuses on the creative and technical act of building the product).
+P241	military branch	The military unit, individual, or office (Arg1) officially belongs to or serves within a specific branch of the armed forces (Arg2).
+P403	mouth of the watercourse	The watercourse or river (Arg1) flows into or discharges its water into a specific larger body of water (Arg2).
+P1411	nominated for	The person, organization, or work (Arg1) received a formal nomination for a specific award, prize, or professional honor (Arg2).
+P135	movement	The person or work (Arg1) aligns with or was significantly influenced by a specific literary, artistic, or scientific movement (Arg2).
+P991	successful candidate	The election process (Arg1) resulted in a specific successful candidate (Arg2) being officially elected or chosen for a position.
+P156	followed by	The subject (Arg1) precedes or is followed by the immediate successor or subsequent item (Arg2) in a logical sequence.
+P176	manufacturer	The commercial product (Arg1) identifies (Arg2) as the industrial company, brand, or organization responsible for its physical production.
+P31	instance of	The subject (Arg1) is an individual example that belongs to the general conceptual class or category (Arg2) (the "is-a" relation, e.g., "London is a city").
+P1877	after a work by	The work or item (Arg1) uses the original artist or creator (Arg2) as its primary model or source of inspiration.
+P102	member of political party	The person (Arg1) maintains an official membership or affiliation with a specific political party (Arg2).
+P1408	licensed to broadcast to	The radio or television station (Arg1) possesses a legal license to broadcast to a specific geographical region or territory (Arg2).
+P159	headquarters location	The organization (Arg1) maintains its principal administrative center or main office in a specific city or locality (Arg2).
+P3373	sibling	The subject (Arg1) shares at least one biological or legal parent with the person (Arg2).
+P1303	instrument	The person (Arg1) plays or utilizes a specific musical instrument (Arg2) in their professional or artistic career.
+P17	country	The item (Arg1) is geographically located within or legally linked to the specific sovereign state or nation (Arg2).
+P106	occupation	The person (Arg1) identifies as or is professionally categorized by a specific job role, trade, or functional title (Arg2) (focuses on their identity in the labor market, e.g., "physicist", "journalist", "surgeon").
+P551	residence	The person (Arg1) maintains their home or lives for a significant period in a specific city, region, or address (Arg2).
+P937	work location	The person or organization (Arg1) performed their professional work, business, or research in a specific geographical location (Arg2).
+P355	subsidiary	The parent corporation (Arg1) owns, controls, or manages a subsidiary company or organization (Arg2).
+P178	developer	The software, hardware, or system (Arg1) identifies (Arg2) as the organization or individual responsible for its original technical design and programming.
+P241	military branch	The military unit, individual, or office (Arg1) officially belongs to a specific branch of the national armed forces (Arg2).
+P403	mouth of the watercourse	The watercourse (Arg1) discharges its flow into a specific terminal point or body of water (Arg2).
+P1411	nominated for	The person, organization, or work (Arg1) received an official nomination for a specific award, prize, or professional honor (Arg2).
+P135	movement	The person or work (Arg1) aligns with or was significantly influenced by a specific literary, artistic, or scientific movement (Arg2).
+P991	successful candidate	The election or selection process (Arg1) resulted in a specific individual (Arg2) winning or being chosen for the position.
+P156	followed by	The subject (Arg1) occurs immediately before the specific successor (Arg2) in a fixed chronological, numerical, or logical sequence.
+P176	manufacturer	The commercial product (Arg1) identifies (Arg2) as the industrial company or brand responsible for its physical production.
+P1877	after a work by	The item (Arg1) uses the original artist or creator (Arg2) as its primary model, inspiration, or prototype.
+P102	member of political party	The person (Arg1) maintains a formal membership or official affiliation with a specific political party (Arg2).
+P1408	licensed to broadcast to	The radio or television station (Arg1) possesses a legal license to broadcast to a specific geographical region or territory (Arg2).
+P159	headquarters location	The organization (Arg1) maintains its principal administrative center or corporate seat in a specific city or locality (Arg2).
+P3373	sibling	The subject (Arg1) shares the same biological or legal parents with the person (Arg2).
+P1303	instrument	The person (Arg1) plays or utilizes a specific musical instrument (Arg2) as part of their professional career.
+P17	country	The item (Arg1) is geographically located in or legally associated with the specific sovereign state (Arg2) (strictly for national-level sovereign entities).
+P551	residence	The person (Arg1) maintains their primary home or lives for a significant period in a specific city, region, or address (Arg2).
+P937	work location	The person or organization (Arg1) performed professional work, business, or research in a specific geographical location or institution (Arg2).
+P355	subsidiary	The parent corporation (Arg1) owns, controls, or manages a specific subsidiary company or organization (Arg2).
+P710	participant	The event or process (Arg1) officially includes the person or group (Arg2) as an active contributor or attendee during its execution.
+P137	operator	The facility, equipment, or service (Arg1) identifies (Arg2) as the entity responsible for its day-to-day management and functioning.
+P674	characters	The creative work (Arg1) features or depicts specific fictional or non-fictional individuals (Arg2) as characters.
+P466	occupant	The physical property or building (Arg1) hosts a person, family, or organization (Arg2) as its current or historical occupant.
+P136	genre	The creative work or artist (Arg1) aligns with a specific creative category or thematic classification (Arg2).
+P306	operating system	The software application or hardware device (Arg1) requires or utilizes a specific system software (Arg2) to operate.
+P127	owned by	The subject (Arg1) identifies (Arg2) as the individual or legal entity that holds its legal title or proprietary rights.
+P400	platform	The digital work (Arg1) utilizes a specific computing environment, hardware console, or software framework (Arg2).
+P974	tributary	The upstream watercourse or branch (Arg1) flows into a larger main river system (Arg2).
+P1346	winner	The competitive event or award (Arg1) recognizes a person, team, or organization (Arg2) as its winner.
+P460	said to be the same as	The item (Arg1) is claimed or believed to be identical to another specific item (Arg2).
+P86	composer	The musical work or score (Arg1) identifies (Arg2) as the individual who originally created or arranged its notation and melody.
+P118	league	The team or player (Arg1) participates in a specific professional or amateur sports organization or competitive division (Arg2).
+P264	record label	The music recording or artist (Arg1) maintains an association with a specific record label or commercial brand (Arg2).
+P750	distributor	The creative work (Arg1) identifies (Arg2) as the agency or company responsible for its commercial circulation and delivery.
+P58	screenwriter	The film or television program (Arg1) identifies (Arg2) as the individual responsible for writing its screenplay or script.
+P3450	sports season of league or competition	The specific sports season or year (Arg1) belongs to a larger overarching parent competition or league system (Arg2).
+P105	taxon rank	The biological subject (Arg1) occupies a specific categorical level or status (Arg2) within the biological hierarchy.
+P276	location	The subject (Arg1) is situated at or occurs at a specific, non-administrative physical site, landmark, or venue (Arg2), such as a building, stadium, park, or mountain (strictly focuses on a physical spot rather than a political boundary).
+P101	field of work	The person or organization (Arg1) concentrates their expertise, research, or business activities within a specific subject area, academic discipline, or industry domain (Arg2) (focuses on the topic of expertise, e.g., "quantum mechanics", "investigative reporting", "cardiology").
+P407	language of work or name	The creative work or name (Arg1) uses or is written in the specific language (Arg2).
+P1001	applies to jurisdiction	The law, institution, or legal statement (Arg1) holds official authority within the specific administrative territory or jurisdiction (Arg2).
+P800	notable work	The person (Arg1) identifies (Arg2) as one of their most significant or widely recognized career achievements or creations.
+P131	located in the administrative territorial entity	The subject (Arg1) is situated within the official legal and territorial boundaries of a human-defined political entity (Arg2), such as a province, state, or municipality (strictly focuses on governance, borders, and administrative jurisdiction).
+P177	crosses	The bridge or tunnel (Arg1) spans over or passes beneath the specific physical obstacle (Arg2) such as a river, valley, or road.
+P364	original language of film or TV show	The motion picture or television series (Arg1) uses the specific language (Arg2) in its original production version.
+P2094	competition class	The participant, team, or equipment (Arg1) belongs to a specific official competition classification or eligibility category (Arg2).
+P361	part of	The subject (Arg1) is an essential, logical, or physical component of the larger whole (Arg2) (the "part-whole" relation where Arg1 is a building block of Arg2).
+P641	sport	The person, team, or event (Arg1) participates in or is primarily associated with the specific athletic discipline or sport (Arg2).
+P59	constellation	The astronomical object (Arg1) is located within the specific celestial region or star group known as the constellation (Arg2).
+P413	position played on team / speciality	The sports player (Arg1) plays in a specific tactical role, field position, or athletic specialization (Arg2) within a team structure.
+P206	located in or next to body of water	The place or landmark (Arg1) is situated on the banks of or within the geographical boundaries of the specific body of water (Arg2).
+P412	voice type	The singer (Arg1) possesses a vocal range and quality classified under the specific musical category or voice type (Arg2).
+P155	follows	The subject (Arg1) occurs immediately after the specific predecessor (Arg2) in a fixed chronological, numerical, or logical sequence.
+P26	spouse	The subject (Arg1) maintains a legal marriage or recognized long-term domestic partnership with the person (Arg2).
+P410	military rank	The individual (Arg1) holds the specific official grade, title, or hierarchical level (Arg2) within the armed forces.
+P25	mother	The individual (Arg1) identifies the specific female person (Arg2) as their biological or legally recognized mother.
+P463	member of	The subject (Arg1) maintains a social or professional affiliation/membership with the organization, club, or alliance (Arg2) (focuses on voluntary belonging rather than being a physical part).
+P40	child	The parent (Arg1) identifies the specific individual (Arg2) as their biological or legally adopted offspring.
+P921	main subject	The academic or creative work (Arg1) identifies (Arg2) as its central topic of analysis, discussion, or primary thematic focus.

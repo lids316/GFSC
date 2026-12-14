@@ -1,0 +1,41 @@
+org:founded	organization founded	An organization (Arg1) was established on a specific date (Arg2).
+org:subsidiaries	organization subsidiaries	A parent organization (Arg1) owns or controls a subsidiary organization (Arg2).
+per:date_of_birth	person date of birth	A person (Arg1) was born on a specific date (Arg2).
+org:city_of_headquarters	organization city of headquarters	The main office of an organization (Arg1) is located in a specific city (Arg2).
+per:age	person age	The numerical age of a person (Arg1) at a specific time (Arg2: number).
+per:charges	person charges	A person (Arg1) was formally accused of a specific crime or legal offense (Arg2).
+per:countries_of_residence	person countries of residence	The sovereign nation or country (Arg2) where the person (Arg1) currently resides or has established a long-term legal domicile.
+per:country_of_birth	person country of birth	The specific sovereign nation (Arg2) where the person (Arg1) was physically born at the beginning of their life.
+per:stateorprovinces_of_residence	person stateorprovinces of residence	The first-level subnational administrative entity, such as a state or province (Arg2), where the person (Arg1) currently lives or maintains a residence.
+per:origin	person origin	The ancestral nationality, ethnic roots, or cultural heritage (Arg2) that the person (Arg1) identifies with, reflecting their heritage rather than their current location or physical place of birth.
+org:website	organization website	The official web address(Arg2) (URL) used by an organization (Arg1) .
+per:cities_of_residence	person cities of residence	The specific urban center, town, or municipal locality (Arg2) where the person (Arg1) currently makes their home or has established a residence for a significant period of time.
+per:parents	person parents	The biological or legal progenitors (Arg2) of the subject child (Arg1).
+per:employee_of	person employee of	A person (Arg1) has a general employment or membership affiliation with an organization (Arg2).
+per:city_of_birth	person city of birth	The specific city (Arg2) where a person (Arg1) was physically born.
+org:parents	organization parents	A subsidiary organization (Arg1) is owned or controlled by a parent organization (Arg2).
+org:political/religious_affiliation	organization political religious affiliation	An organization (Arg1) is officially aligned with a political party or religious body (Arg2).
+per:schools_attended	person schools attended	An educational institution (Arg2) that a person (Arg1) attended as a student.
+per:country_of_death	person country of death	The country where a person (Arg1) died (Arg2: country name).
+per:children	person children	The biological or legal offspring (Arg2) of the subject parent (Arg1).
+org:top_members/employees	organization top members employees	A person (Arg2) who holds a high-level leadership or executive position in an organization (Arg1).
+per:date_of_death	person date of death	The specific date on which a person (Arg1) died (Arg2: date/year).
+org:members	organization members	The subject organization (Arg1) is a collective body, alliance, or group that possesses or includes the object organization (Arg2) as one of its constituent members.
+org:alternate_names	organization alternate names	An alias, acronym, or previous name (Arg2) for the same organization (Arg1).
+per:religion	person religion	The religious belief or organized group (Arg2) that a person (Arg1) identifies with .
+org:member_of	organization member of	The subject organization (Arg1) is an entity that belongs to, has joined, or is a part of a larger collective body or alliance (Arg2).
+per:cause_of_death	person cause of death	The specific medical reason or event (Arg2) that led to the death of a person (Arg1).
+org:shareholders	organization shareholders	A person or another organization (Arg2) that owns stock or equity in an organization (Arg1).
+per:stateorprovince_of_birth	person stateorprovince of birth	The first-level subnational administrative entity, such as a state, province, or territory (Arg2), where the person (Arg1) was physically born.
+per:title	person title	The professional rank, job title, or honorific (Arg2) held by a person (Arg1).
+org:number_of_employees/members	organization number of employees members	The total count of people working for or belonging to an organization (Arg1) (Arg2: number).
+org:dissolved	organization dissolved	The date (Arg2) on which an organization (Arg1) ceased to exist or was liquidated.
+org:country_of_headquarters	organization country of headquarters	The country where an organization (Arg1) is legally registered or has its main office (Arg2: country name).
+per:alternate_names	person alternate names	An alias, pseudonym, or common name (Arg2) for the same person (Arg1) .
+per:siblings	person siblings	A person (Arg2) who shares at least one parent with the subject (Arg1).
+org:stateorprovince_of_headquarters	organization stateorprovince of headquarters	The subnational region (state/province) (Arg2) where an organization's (Arg1) headquarters is located .
+per:spouse	person spouse	A person (Arg2) to whom the subject (Arg1) is legally or traditionally married.
+per:other_family	person other family	A family member (Arg2) related to the person (Arg1) through blood or marriage, excluding parents, children, siblings, or spouses.
+per:city_of_death	person city of death	The specific city, town, or municipal urban center (Arg2) where the death of the person (Arg1) occurred.
+per:stateorprovince_of_death	person stateorprovince of death	The first-level subnational administrative region, such as a state or province (Arg2), where the person (Arg1) was located at the time of their death.
+org:founded_by	organization founded by	The person(s) or entity (Arg2) responsible for establishing the organization (Arg1).
